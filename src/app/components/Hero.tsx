@@ -1,4 +1,4 @@
-import profileImage from 'figma:asset/9a32dc10b6c7688e60ae8512262d9a46354478bd.png';
+import profileImage from '../../assets/9a32dc10b6c7688e60ae8512262d9a46354478bd.png';
 
 export default function Hero() {
   return (
